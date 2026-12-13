@@ -1,0 +1,7 @@
+{
+  "model": "Smogy/SMOGY-Ai-images-detector",
+  "images_tested": 500,
+  "overall_accuracy": 0.516,
+  "accuracy_on_fake": 0.996,
+  "accuracy_on_real": 0.036
+}

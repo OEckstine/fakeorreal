@@ -1,0 +1,501 @@
+file,truth,prediction,confidence,correct
+data/cifake/test/FAKE/262 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/134.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/503 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/46 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/427 (8).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/303 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/249.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/902 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/226 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/97 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/720 (3).jpg,artificial,artificial,0.9996,True
+data/cifake/test/FAKE/145 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/141 (9).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/236 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/420 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/441 (2).jpg,artificial,artificial,0.9996,True
+data/cifake/test/FAKE/843.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/987 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/137 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/926 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/391 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/901 (9).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/717 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/423 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/760.jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/968 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/508 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/107 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/333 (6).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/721 (5).jpg,artificial,artificial,0.9997,True
+data/cifake/test/FAKE/60 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/508 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/327 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/415 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/595 (5).jpg,artificial,artificial,0.9998,True
+data/cifake/test/FAKE/249 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/234.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/659 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/240 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/628 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/605 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/99 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/489 (4).jpg,artificial,artificial,0.9998,True
+data/cifake/test/FAKE/162 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/776 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/89 (6).jpg,artificial,artificial,0.9998,True
+data/cifake/test/FAKE/282 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/657 (2).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/214 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/912 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/530 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/631 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/95.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/382 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/20.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/166 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/434 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/525 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/215 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/441 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/247 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/659 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/508 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/767 (9).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/636 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/338 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/644 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/622 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/407 (3).jpg,artificial,artificial,0.986,True
+data/cifake/test/FAKE/492 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/202.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/998 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/350 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/887 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/46 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/339 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/780 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/658 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/497 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/92 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/421 (9).jpg,artificial,artificial,0.9877,True
+data/cifake/test/FAKE/577 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/180 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/436 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/145 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/563 (9).jpg,artificial,human,0.8264,False
+data/cifake/test/FAKE/690 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/493 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/196 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/409 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/935 (3).jpg,artificial,artificial,0.9689,True
+data/cifake/test/FAKE/562 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/411 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/834.jpg,artificial,artificial,0.9991,True
+data/cifake/test/FAKE/682 (3).jpg,artificial,artificial,0.9918,True
+data/cifake/test/FAKE/775 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/309 (10).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/489.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/303 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/462 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/926 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/894 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/486 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/960 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/73.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/96 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/688 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/632 (10).jpg,artificial,artificial,0.9996,True
+data/cifake/test/FAKE/421 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/301 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/85 (9).jpg,artificial,artificial,0.9939,True
+data/cifake/test/FAKE/826 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/231.jpg,artificial,artificial,0.7061,True
+data/cifake/test/FAKE/168 (2).jpg,artificial,artificial,0.9994,True
+data/cifake/test/FAKE/26 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/323 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/334 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/720 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/979 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/192 (10).jpg,artificial,artificial,0.9981,True
+data/cifake/test/FAKE/666 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/661 (3).jpg,artificial,artificial,0.9997,True
+data/cifake/test/FAKE/978 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/789 (9).jpg,artificial,artificial,0.9972,True
+data/cifake/test/FAKE/879.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/469.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/914 (5).jpg,artificial,artificial,0.9997,True
+data/cifake/test/FAKE/114 (9).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/267 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/890 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/492 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/60 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/262 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/530 (9).jpg,artificial,artificial,0.9968,True
+data/cifake/test/FAKE/74 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/331 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/768 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/102 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/487 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/837 (2).jpg,artificial,artificial,0.9998,True
+data/cifake/test/FAKE/361 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/847 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/255 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/538.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/997 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/391 (9).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/65 (7).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/336 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/894 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/880.jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/0.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/982 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/577 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/819 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/126.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/263 (3).jpg,artificial,artificial,0.9982,True
+data/cifake/test/FAKE/633 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/551 (9).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/451 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/183.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/453 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/935 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/214 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/224 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/815 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/20 (4).jpg,artificial,artificial,0.9069,True
+data/cifake/test/FAKE/884 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/284 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/288 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/8 (8).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/909 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/341 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/49 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/877 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/993 (9).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/722 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/410 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/894 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/395 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/558 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/687 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/649 (9).jpg,artificial,artificial,0.6552,True
+data/cifake/test/FAKE/744 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/861.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/764 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/277 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/464 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/43 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/192.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/597.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/129 (5).jpg,artificial,artificial,0.9991,True
+data/cifake/test/FAKE/966 (9).jpg,artificial,artificial,0.9956,True
+data/cifake/test/FAKE/915 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/438 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/967 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/422 (9).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/108 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/202 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/185 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/436 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/198 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/144 (5).jpg,artificial,artificial,0.9994,True
+data/cifake/test/FAKE/586 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/202 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/857 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/449.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/509 (3).jpg,artificial,artificial,0.9988,True
+data/cifake/test/FAKE/814 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/414 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/894 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/293 (8).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/940 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/949 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/796 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/457 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/796.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/699.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/379.jpg,artificial,artificial,0.9791,True
+data/cifake/test/FAKE/237 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/240 (9).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/734 (3).jpg,artificial,artificial,0.9996,True
+data/cifake/test/FAKE/620 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/722.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/704 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/788 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/178 (8).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/243 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/188 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/692 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/599.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/26 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/465 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/380.jpg,artificial,artificial,0.9945,True
+data/cifake/test/FAKE/379 (7).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/89 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/760 (10).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/304 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/369 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/509 (4).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/780.jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/467 (3).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/209 (6).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/752 (10).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/91 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/242 (5).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/172 (9).jpg,artificial,artificial,0.9123,True
+data/cifake/test/FAKE/896 (7).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/12 (2).jpg,artificial,artificial,1.0,True
+data/cifake/test/FAKE/235 (9).jpg,artificial,artificial,0.9999,True
+data/cifake/test/FAKE/447 (3).jpg,artificial,artificial,0.9998,True
+data/cifake/test/REAL/0272 (5).jpg,human,artificial,0.98,False
+data/cifake/test/REAL/0665 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0795 (7).jpg,human,artificial,0.9842,False
+data/cifake/test/REAL/0788 (7).jpg,human,artificial,0.9889,False
+data/cifake/test/REAL/0350 (3).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0657 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0096 (10).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0269 (8).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0620.jpg,human,artificial,0.9982,False
+data/cifake/test/REAL/0003 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0639 (7).jpg,human,artificial,0.9993,False
+data/cifake/test/REAL/0434 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0745 (5).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0467 (4).jpg,human,artificial,0.8674,False
+data/cifake/test/REAL/0693 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0910 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0797 (4).jpg,human,artificial,0.9586,False
+data/cifake/test/REAL/0253 (7).jpg,human,artificial,0.9943,False
+data/cifake/test/REAL/0311 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0486 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0356 (7).jpg,human,artificial,0.9994,False
+data/cifake/test/REAL/0095 (9).jpg,human,artificial,0.6854,False
+data/cifake/test/REAL/0948.jpg,human,artificial,0.947,False
+data/cifake/test/REAL/0888 (4).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0099 (9).jpg,human,artificial,0.9994,False
+data/cifake/test/REAL/0513 (9).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0093 (7).jpg,human,artificial,0.9922,False
+data/cifake/test/REAL/0082 (2).jpg,human,artificial,0.999,False
+data/cifake/test/REAL/0957 (2).jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0781 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0823 (9).jpg,human,artificial,0.9985,False
+data/cifake/test/REAL/0870 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0257.jpg,human,artificial,0.9987,False
+data/cifake/test/REAL/0093 (2).jpg,human,artificial,0.9996,False
+data/cifake/test/REAL/0832 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0131 (3).jpg,human,artificial,0.9939,False
+data/cifake/test/REAL/0304 (5).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0112 (3).jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0974.jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0111 (4).jpg,human,artificial,0.9949,False
+data/cifake/test/REAL/0385 (4).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0661 (6).jpg,human,artificial,0.9996,False
+data/cifake/test/REAL/0196 (5).jpg,human,artificial,0.9996,False
+data/cifake/test/REAL/0933 (4).jpg,human,artificial,0.9992,False
+data/cifake/test/REAL/0403 (4).jpg,human,artificial,0.9986,False
+data/cifake/test/REAL/0948 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0974 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0065 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0134 (4).jpg,human,human,0.8016,True
+data/cifake/test/REAL/0686 (9).jpg,human,human,0.5141,True
+data/cifake/test/REAL/0956 (3).jpg,human,artificial,0.9973,False
+data/cifake/test/REAL/0926 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0856 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0518 (4).jpg,human,artificial,0.9988,False
+data/cifake/test/REAL/0427 (3).jpg,human,artificial,0.9962,False
+data/cifake/test/REAL/0334 (7).jpg,human,artificial,0.9988,False
+data/cifake/test/REAL/0514 (8).jpg,human,artificial,0.9996,False
+data/cifake/test/REAL/0391 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0435 (2).jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0648 (5).jpg,human,artificial,0.9991,False
+data/cifake/test/REAL/0214 (5).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0491 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0749 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0518 (10).jpg,human,artificial,0.9742,False
+data/cifake/test/REAL/0118 (9).jpg,human,artificial,0.9811,False
+data/cifake/test/REAL/0015 (3).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0750 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0922 (5).jpg,human,human,0.7873,True
+data/cifake/test/REAL/0163 (9).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0120 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0880 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0349 (3).jpg,human,artificial,0.9996,False
+data/cifake/test/REAL/0828 (9).jpg,human,artificial,0.8192,False
+data/cifake/test/REAL/0217 (10).jpg,human,artificial,0.9544,False
+data/cifake/test/REAL/0571 (9).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0112 (8).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0400 (3).jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0605 (5).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0466.jpg,human,artificial,0.989,False
+data/cifake/test/REAL/0258 (5).jpg,human,human,0.8177,True
+data/cifake/test/REAL/0717.jpg,human,artificial,0.9994,False
+data/cifake/test/REAL/0890 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0495 (7).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0866 (7).jpg,human,artificial,0.9541,False
+data/cifake/test/REAL/0012 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0908 (7).jpg,human,artificial,0.9825,False
+data/cifake/test/REAL/0490 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0169 (8).jpg,human,artificial,0.9997,False
+data/cifake/test/REAL/0220 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0433 (4).jpg,human,artificial,0.9882,False
+data/cifake/test/REAL/0189 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0175 (4).jpg,human,artificial,0.9818,False
+data/cifake/test/REAL/0906 (5).jpg,human,artificial,0.9929,False
+data/cifake/test/REAL/0254 (7).jpg,human,artificial,0.9958,False
+data/cifake/test/REAL/0446 (3).jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0461 (7).jpg,human,artificial,0.9737,False
+data/cifake/test/REAL/0990.jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0345 (10).jpg,human,artificial,0.9997,False
+data/cifake/test/REAL/0561 (8).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0333 (6).jpg,human,artificial,0.9977,False
+data/cifake/test/REAL/0432 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0828 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0800 (5).jpg,human,artificial,0.5581,False
+data/cifake/test/REAL/0411 (5).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0083 (3).jpg,human,artificial,0.9292,False
+data/cifake/test/REAL/0151 (3).jpg,human,artificial,0.9993,False
+data/cifake/test/REAL/0693.jpg,human,artificial,0.9823,False
+data/cifake/test/REAL/0453 (4).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0072 (3).jpg,human,artificial,0.9983,False
+data/cifake/test/REAL/0005 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0546 (5).jpg,human,artificial,0.9997,False
+data/cifake/test/REAL/0214 (4).jpg,human,artificial,0.9888,False
+data/cifake/test/REAL/0429 (2).jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0264 (8).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0723.jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0903 (9).jpg,human,artificial,0.9857,False
+data/cifake/test/REAL/0700 (8).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0918.jpg,human,artificial,0.9929,False
+data/cifake/test/REAL/0015 (9).jpg,human,artificial,0.9657,False
+data/cifake/test/REAL/0183 (3).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0123 (3).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0244 (3).jpg,human,human,0.8265,True
+data/cifake/test/REAL/0893 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0059 (10).jpg,human,artificial,0.523,False
+data/cifake/test/REAL/0604.jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0954 (4).jpg,human,artificial,0.9997,False
+data/cifake/test/REAL/0905 (3).jpg,human,artificial,0.6109,False
+data/cifake/test/REAL/0242 (7).jpg,human,artificial,0.9977,False
+data/cifake/test/REAL/0704 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0208 (9).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0068 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0505 (10).jpg,human,artificial,0.9997,False
+data/cifake/test/REAL/0597 (5).jpg,human,artificial,0.9996,False
+data/cifake/test/REAL/0065 (4).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0586 (3).jpg,human,artificial,0.9796,False
+data/cifake/test/REAL/0344 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0408 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0168 (5).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0579 (5).jpg,human,artificial,0.8828,False
+data/cifake/test/REAL/0917 (4).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0253 (3).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0387 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0266 (3).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0290 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0675 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0040 (7).jpg,human,artificial,0.9871,False
+data/cifake/test/REAL/0293 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0544 (3).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0674 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0406 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0437 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0260 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0177 (2).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0626 (8).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0063 (5).jpg,human,artificial,0.9997,False
+data/cifake/test/REAL/0771 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0364 (5).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0326.jpg,human,artificial,0.9783,False
+data/cifake/test/REAL/0754 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0572 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0500 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0372 (9).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0365 (3).jpg,human,artificial,0.8734,False
+data/cifake/test/REAL/0038 (8).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0316 (5).jpg,human,artificial,0.9976,False
+data/cifake/test/REAL/0652 (9).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0537 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0456 (5).jpg,human,artificial,0.8844,False
+data/cifake/test/REAL/0113 (8).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0457 (4).jpg,human,artificial,0.9993,False
+data/cifake/test/REAL/0575 (4).jpg,human,artificial,0.9981,False
+data/cifake/test/REAL/0834 (7).jpg,human,artificial,0.9735,False
+data/cifake/test/REAL/0654 (9).jpg,human,artificial,0.9995,False
+data/cifake/test/REAL/0878 (6).jpg,human,human,0.8479,True
+data/cifake/test/REAL/0542 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0045 (3).jpg,human,artificial,0.9985,False
+data/cifake/test/REAL/0188.jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0427.jpg,human,artificial,0.9997,False
+data/cifake/test/REAL/0292 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0951 (3).jpg,human,artificial,0.9901,False
+data/cifake/test/REAL/0434.jpg,human,artificial,0.6192,False
+data/cifake/test/REAL/0062 (7).jpg,human,artificial,0.9994,False
+data/cifake/test/REAL/0177 (7).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0977 (5).jpg,human,human,0.5432,True
+data/cifake/test/REAL/0711.jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0566 (4).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0513.jpg,human,artificial,0.9991,False
+data/cifake/test/REAL/0714.jpg,human,artificial,0.9964,False
+data/cifake/test/REAL/0993 (3).jpg,human,human,0.9431,True
+data/cifake/test/REAL/0837.jpg,human,artificial,0.9922,False
+data/cifake/test/REAL/0189 (5).jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0631 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0944 (7).jpg,human,artificial,0.9831,False
+data/cifake/test/REAL/0311 (5).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0417 (4).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0072 (8).jpg,human,artificial,0.9987,False
+data/cifake/test/REAL/0714 (5).jpg,human,artificial,0.9891,False
+data/cifake/test/REAL/0002 (8).jpg,human,artificial,0.9995,False
+data/cifake/test/REAL/0851 (9).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0882 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0322 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0596 (8).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0706 (7).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0114 (7).jpg,human,artificial,0.9524,False
+data/cifake/test/REAL/0540.jpg,human,human,0.9775,True
+data/cifake/test/REAL/0514 (4).jpg,human,artificial,0.9981,False
+data/cifake/test/REAL/0204 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0492 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0830 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0506 (8).jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0669 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0534 (5).jpg,human,artificial,0.9997,False
+data/cifake/test/REAL/0659 (3).jpg,human,artificial,0.9943,False
+data/cifake/test/REAL/0484 (5).jpg,human,artificial,0.9821,False
+data/cifake/test/REAL/0908 (4).jpg,human,artificial,0.9999,False
+data/cifake/test/REAL/0208 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0314 (4).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0688 (9).jpg,human,artificial,0.9985,False
+data/cifake/test/REAL/0621 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0285 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0932 (5).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0493 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0665 (4).jpg,human,artificial,0.5941,False
+data/cifake/test/REAL/0897 (8).jpg,human,artificial,0.9998,False
+data/cifake/test/REAL/0000 (7).jpg,human,artificial,0.6828,False
+data/cifake/test/REAL/0497 (9).jpg,human,artificial,0.9254,False
+data/cifake/test/REAL/0470 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0344 (4).jpg,human,artificial,0.9972,False
+data/cifake/test/REAL/0704 (4).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0950 (3).jpg,human,artificial,0.9921,False
+data/cifake/test/REAL/0993.jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0527.jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0761 (9).jpg,human,artificial,0.9994,False
+data/cifake/test/REAL/0723 (9).jpg,human,artificial,0.7698,False
+data/cifake/test/REAL/0724 (5).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0350 (2).jpg,human,artificial,0.9996,False
+data/cifake/test/REAL/0837 (6).jpg,human,artificial,0.9746,False
+data/cifake/test/REAL/0775 (3).jpg,human,artificial,0.9994,False
+data/cifake/test/REAL/0278 (10).jpg,human,artificial,0.9935,False
+data/cifake/test/REAL/0138.jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0464.jpg,human,artificial,0.9957,False
+data/cifake/test/REAL/0844 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0549 (2).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0153 (10).jpg,human,artificial,0.7828,False
+data/cifake/test/REAL/0384 (9).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0508 (6).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0368 (10).jpg,human,artificial,1.0,False
+data/cifake/test/REAL/0326 (3).jpg,human,artificial,0.9994,False
+data/cifake/test/REAL/0241 (5).jpg,human,artificial,0.9996,False
+data/cifake/test/REAL/0040 (10).jpg,human,artificial,1.0,False
