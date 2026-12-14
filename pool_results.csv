@@ -1,0 +1,5 @@
+source,label,correct
+CIFAKE,fake,1.0
+CIFAKE,real,0.0
+Modern,fake,0.3
+Modern,real,0.9

@@ -155,3 +155,20 @@ with tab_about:
             "CIFAKE images are 32x32 pixels, and upscaled low-resolution photos appear to "
             "look 'synthetic' to the detector."
         )
+    st.subheader("How it did on modern images")
+    pool_path = Path("pool_results.csv")
+    if pool_path.exists():
+        p = pd.read_csv(pool_path)
+
+        def rate(source, label):
+            return p[(p["source"] == source) & (p["label"] == label)]["correct"].iloc[0]
+
+        c1, c2 = st.columns(2)
+        c1.metric("Modern fakes caught", f"{rate('Modern', 'fake'):.0%}")
+        c2.metric("Modern real correct", f"{rate('Modern', 'real'):.0%}")
+        st.write(
+            "On recent, high-resolution images the bias flips: the model calls most things real "
+            "and misses most AI-generated images. It seems to judge image quality more than "
+            "origin, so it fails on the images people would most want it to catch. "
+            "(Small sample: 10 images per group.)"
+        )
